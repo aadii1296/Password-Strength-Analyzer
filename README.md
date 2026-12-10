@@ -1,28 +1,20 @@
 # Password Strength Analyzer
 
-## Description
-A cybersecurity tool that analyzes password strength based on:
-- Password Length
-- Uppercase Letters
-- Lowercase Letters
-- Numbers
-- Special Characters
+A cybersecurity project built using Python and Tkinter.
 
 ## Features
-- Password Strength Detection
+- Password Strength Analysis
+- Password Complexity Check
 - Strength Meter
 - Security Suggestions
-- GUI Interface using Tkinter
+- GUI using Tkinter
 
 ## Technologies Used
 - Python
 - Tkinter
 
-## How to Run
+## Run
 
-```bash
 python gui.py
-```
 
 ## Author
-Aditya
