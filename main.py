@@ -1,8 +1,9 @@
-password = input("Enter Password: ")
-
-print("Your password is:", password)
-
-from analyzer import check_length
+def check_length(password):
+    if len(password) >= 12:
+        return "Strong length"
+    if len(password) >= 8:
+        return "Good length"
+    return "Weak length"
 
 password = input("Enter Password: ")
 
